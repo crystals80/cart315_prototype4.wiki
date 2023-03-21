@@ -2,14 +2,14 @@
 
 ## <b>Design Hypothesis</b>
 
-By presenting a simple game without much guidance, I believe that the playtesters will catch on quickly after a few trial and error that the obstacles are to be avoided. So if I provide them with obstacles that aren't blocking their jumps, then the player will be able to jump over these obstacles without following the actual "entrance" or "pathway" made for them. That said, will the play make the effort and time to careful by-pass the obstacles?  
+By presenting a simple game without much guidance, I believe that the playtesters will catch on quickly after a few trials and errors that the obstacles are to be avoided. So if I provide them with obstacles that aren't blocking their jumps, then the player will be able to jump over these obstacles without following the actual "entrance" or "pathway" made for them. That said, will the play make the effort and time to carefully bypass the obstacles?  
 
 ## <b>List of questions for playtesters</b>
 <ol><li>Was the game clear even without instructions?</li>
   <li>How many tries did it takes you to get to the finish line?</li>
-  <li>What do you think of the audios?</li>
+  <li>What do you think of the audio?</li>
   <li>Did you try jumping down from the platform?</li>
-  <li>Which part was most difficult to by-pass?</li>
+  <li>Which part was most difficult to bypass?</li>
   <li>What do you think of the 45 degrees angle perspective?</li></ol> 
   
   ## <b>Playtesting Notes</b>  
@@ -38,9 +38,9 @@ By presenting a simple game without much guidance, I believe that the playtester
   
   ### <b>Player 2: Ally</b>
   
-  <ul><li>Died multiple times at the beginning trying to understand the controls and camera angle</li>
+  <ul><li>Died multiple times in the beginning trying to understand the controls and camera angle</li>
       <li>Tried to crouch to get through the 1st door</li>
-      <li>Tried to follow the pathway rather than jumping every obstacles</li>
+      <li>Tried to follow the pathway rather than jumping every obstacle</li>
       <li>Got passed the 2nd door</li></ul>
 
   <b>Q&A</b>
@@ -114,7 +114,7 @@ By presenting a simple game without much guidance, I believe that the playtester
       <li>8 tries, is second to finish and is the fastest to finish the "race" (~3 min)</li>
       <li>I like the sounds and soundtrack. They add to the experience. They're simple</li>
       <li>I did not</li>
-      <li>I think the last long block was tricky to by-pass since it has a shadow making it unsure if I should go straight or not. Also, due to the X-Ray vision.</li>
+      <li>I think the last long block was tricky to bypass since it has a shadow making it unsure if I should go straight or not. Also, due to the X-Ray vision.</li>
       <li>I appreciate the innovative thinking in changing the camera angle</li></ol>
 
   <b>Comments:</b> 
@@ -122,7 +122,7 @@ By presenting a simple game without much guidance, I believe that the playtester
   <ul><em><li>Oh my god, these controls are crazy!</li>
       <li>Jumping does help a lot</li>
       <li>I suggest adding levels and platforms to make it more challenging</li>
-      <li>Maybe add a vertical path making the user to jump up or down, rather than going straight</li>
+      <li>Maybe add a vertical path making the user jump up or down, rather than going straight</li>
       <li>Was the X-Ray vision intended? Will you keep it?</li></em></ul> 
   
   ### <b>Player 6</b>
@@ -168,13 +168,7 @@ By presenting a simple game without much guidance, I believe that the playtester
   ### <b>Player 8: Alex</b>
   
   <ul><li>Take his time to carefully strategize and to avoid the obstacles</li>
-      <li>Jump from the side (outside the platform then back to the platform) to see if he can avoid the doors - trying to find another alternative way to bypass the obstacles → hit or miss but timing is crucial for this to be successful</li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+      <li>Jump from the side (outside the platform then back to the platform) to see if he can avoid the doors - trying to find another alternative way to bypass the obstacles → hit or miss but timing is crucial for this to be successful</li></ul>
 
   <b>Q&A</b>
 
@@ -182,25 +176,35 @@ By presenting a simple game without much guidance, I believe that the playtester
       <li>14 tries, got to the 3rd door</li>
       <li>The audio is nice because it tells you what's going on: what you hit, if it's game over or you won</li>
       <li>No, I didn't but it's nice that you added a platform, instead of letting the user fall endlessly</li>
-      <li>The camera angle is the most difficult part of the game making me trusting my initial instinct to reach for the mouse and change the angle, which forces me to accept it as an obstacle itself</li>
+      <li>The camera angle is the most difficult part of the game making me trust my initial instinct to reach for the mouse and change the angle, which forces me to accept it as an obstacle itself</li>
       <li>The camera angle is definitely challenging</li></ol>
 
   <b>Comments:</b> 
 
   <ul><em><li>The door is narrow but is a good challenge too</li>
-      <li>The music is fast-paced, kind of inducing stress. I like it because it influences the challenge, similar to having a timer</li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul>
+      <li>The music is fast-paced, kind of inducing stress. I like it because it influences the challenge, similar to having a timer</li></em></ul>
 
   ### <b>Common Issues<b>
   
-  
+  <ul><li>The controls are sensitive due to camera angle</li>
+      <li>The fall was a few seconds too long</li>
+      <li>The door gap is a bit too narrow</li>
+      <li>The X-ray vision effect from the last obstacle block</li></ul>
 
   ### <b>Suggestions or Improvements to make<b>
 
-  
+  <ul><li>Add a heart health bar</li>
+      <li>Add a timer on certain levels</li>
+      <li>Add more levels of difficulty</li>
+      <li>Add checkpoints for certain longer levels</li>
+      <li>Make the block non-xray and opaque or not?</li>
+      <li>Add vertical platforms for user to go up/down → better sense of depth</li>
+      <li>Make gaps wider/narrower</li></ul>
 
   ## <b>What did I learn?</b>
 
-  
+  I predicted that everyone will be a bit shocked or surprised by the 45-degree camera angle as it is not the usual perspective we are used to playing in games. I knew that this would make it a challenge for everyone but I didn't expect the controls to be so tricky for everyone. Nonetheless, I am glad that everyone enjoyed the game prototype, despite the confused faces and the sensitive controls. While everyone was testing the prototype, I noticed a bunch of unexpected errors or effects that I haven't noticed because I was so happy that the main function of the game worked!
+
+  It is true that there is a lot of potential for this game prototype but I held back in adding more to it: first off, this is a test to see if the game works and, second, I wanted to create a stage of the game where there are both easy and difficult aspects so that playtesters can tell what they appreciate about, what they don't, what they find easy/too easy/difficult/too difficult and such.
+
+  In essence, now that I have a better grasp of my prototype, I can say that this is by far the most successful prototype I did. I also like the simplicity of the game. I think I will choose this prototype to develop as the iterative prototype. That said, after observing the playtesters' game sessions, I can confirm that they all catch on quickly to what to do through trial and error with no instructions, and that most of them would make the effort and time to carefully bypass the obstacles, rather than jumping to bypass them. This is justified by the fact that they feel pressured by the unsuccessful attempts in failing when jumping so they would try to not jump and move to the sides to see if that gives them more chances to succeed in the game.
